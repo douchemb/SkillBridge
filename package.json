@@ -1,0 +1,39 @@
+{
+  "name": "skillbridge",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "npm run test:simulation && npm run test:assessment && npm run test:reports && npm run test:report-storage && npm run test:portfolio && npm run test:auth && npm run test:missions && npm run test:patient-monitor-qc && npm run test:procurement && npm run test:i18n",
+    "test:i18n": "node --experimental-strip-types --test tests/i18n.test.mjs",
+    "test:simulation": "node --experimental-strip-types --test tests/simulation-engine.test.mjs",
+    "test:assessment": "node --experimental-strip-types --test tests/assessment-engine.test.mjs",
+    "test:reports": "node --experimental-strip-types --test tests/report-generation.test.mjs",
+    "test:report-storage": "node --experimental-strip-types --test tests/report-storage.test.mjs",
+    "test:portfolio": "node --experimental-strip-types --test tests/portfolio-service.test.mjs",
+    "test:auth": "node --experimental-strip-types --test tests/auth.test.mjs",
+    "test:missions": "node --experimental-strip-types --test tests/missions.test.mjs",
+    "test:patient-monitor-qc": "node --experimental-strip-types --test tests/patient-monitor-qc.test.mjs",
+    "test:procurement": "node --experimental-strip-types --test tests/procurement.test.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.0",
+    "jspdf": "^4.2.1",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.1.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.1.0",
+    "typescript": "~5.7.2",
+    "vite": "^6.0.7"
+  }
+}

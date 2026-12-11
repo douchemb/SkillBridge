@@ -1,0 +1,11 @@
+
+> skillbridge@0.1.0 dev
+> vite --host 0.0.0.0
+
+
+  VITE v6.4.6  ready in 701 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://192.168.56.1:5173/
+  ➜  Network: http://10.210.135.198:5173/
+  ➜  press h + enter to show help
